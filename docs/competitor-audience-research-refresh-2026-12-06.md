@@ -38,11 +38,11 @@ I reviewed official US T-shirt collection pages and the COS fit guide on 2026-12
 
 ## Comparison
 
-| Competitor | Observed strength on reviewed pages | Useful lesson for Min | Important limit |
-| --- | --- | --- | --- |
-| UNIQLO | Functional categories and visible product-level comparison details | Make size, price, and the next action easy to locate | Min has one product, so it does not need a large filter system |
-| COS | Clear fit groupings and explanations of silhouette | Explain fit in plain language when product evidence exists | Min has not supplied garment measurements or verified fit details |
-| Everlane | Product/fabric categories and product-information messaging | Prefer specific, verified facts over vague quality language | Retailer claims are not independent proof and cannot be transferred to Min |
+| Competitor | Observed strength on reviewed pages                                | Useful lesson for Min                                       | Important limit                                                            |
+| ---------- | ------------------------------------------------------------------ | ----------------------------------------------------------- | -------------------------------------------------------------------------- |
+| UNIQLO     | Functional categories and visible product-level comparison details | Make size, price, and the next action easy to locate        | Min has one product, so it does not need a large filter system             |
+| COS        | Clear fit groupings and explanations of silhouette                 | Explain fit in plain language when product evidence exists  | Min has not supplied garment measurements or verified fit details          |
+| Everlane   | Product/fabric categories and product-information messaging        | Prefer specific, verified facts over vague quality language | Retailer claims are not independent proof and cannot be transferred to Min |
 
 ## Audience research
 
@@ -90,13 +90,13 @@ These are proposed checks, not completed research.
 
 ## Research trace and next checks
 
-| Finding | Min decision | Verification still required |
-| --- | --- | --- |
-| UNIQLO exposes product categories and comparison details | Keep Min's single-product choice uncluttered and its key action visible | Manually inspect the page at desktop and mobile widths |
-| COS explains fit differences | Add fit guidance only when Min has real measurements | Check every published fit statement against approved product data |
-| Everlane highlights fabric/product information | Add verified composition and care facts when available | Trace each fact to a supplier or product record |
-| Practical Minimalist is the selected primary hypothesis | Optimize the first-use path for clarity and low decision effort | Conduct the proposed user conversations and task observations |
-| Design-conscious shopper is the selected secondary hypothesis | Preserve useful visual/product detail without overloading the page | Ask users which details they need and observe their page use |
+| Finding                                                       | Min decision                                                            | Verification still required                                       |
+| ------------------------------------------------------------- | ----------------------------------------------------------------------- | ----------------------------------------------------------------- |
+| UNIQLO exposes product categories and comparison details      | Keep Min's single-product choice uncluttered and its key action visible | Manually inspect the page at desktop and mobile widths            |
+| COS explains fit differences                                  | Add fit guidance only when Min has real measurements                    | Check every published fit statement against approved product data |
+| Everlane highlights fabric/product information                | Add verified composition and care facts when available                  | Trace each fact to a supplier or product record                   |
+| Practical Minimalist is the selected primary hypothesis       | Optimize the first-use path for clarity and low decision effort         | Conduct the proposed user conversations and task observations     |
+| Design-conscious shopper is the selected secondary hypothesis | Preserve useful visual/product detail without overloading the page      | Ask users which details they need and observe their page use      |
 
 ## Sources and review date
 

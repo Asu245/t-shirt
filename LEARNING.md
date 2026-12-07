@@ -5,7 +5,7 @@ AI-drafted task evidence, not a transcript or grade. This file may be public: re
 - **Feature:** BRAND-001 — approved direction applied locally; learner chose to keep the layout and adopted a secondary layering audience hypothesis
 - **Date:** 2026-11-05
 - **Conversation context available:** Current chat; setup and scope discussion available
-- **Review status:** Current note reviewed by learner for accuracy on 2026-11-09; test interpretation reviewed on 2026-11-23
+- **Review status:** Earlier excerpts reviewed on 2026-11-09; test interpretation reviewed on 2026-11-23; current served-page and test-interpretation excerpts reviewed on 2026-12-07
 
 ## Student contributions
 
@@ -17,8 +17,8 @@ AI-drafted task evidence, not a transcript or grade. This file may be public: re
 - **Ethical element choice:** “I would like to keep it,” approving the AI-proposed free styling tip as a first possible element. This is approval of the proposal; the learner's explanation of what need it helps remains pending.
 - **Tip benefit:** After an AI example that the tip gives someone “a simple place to start,” the learner said, “That works.” This is acceptance of an AI-suggested benefit, not an independent explanation.
 - **Second ethical element:** “Sure” approved the AI-proposed line “For anyone who wants getting dressed to feel simpler.” After being asked what it might help with, the learner explained (paraphrase) that it could make deciding what to wear easier and take less time. This is a design rationale, not customer research.
-- **Interpretation of one actual check:** The test checks that a shirt cannot be added to the bag until a size is selected. If no size is selected, the store should display an error message and keep the bag empty.
-- **Browser first impression:** Learner said the page was “very easy to understand and very simple” and that “the overall layout is really simple and easy to understand.” At that point, no keep/revise decision had been given.
+- **Interpretation of one actual check:** The test checks that a shirt cannot be added to the bag until a size is selected. If no size is selected, the store should display an error message and keep the bag empty. In the resumed 2026-12-07 chat, after a hint, the learner also explained that the negative check catches a bug where “a T-shirt” could be added even when no size was selected.
+- **Browser first impression:** Learner said the page was “very easy to understand and very simple” and that “the overall layout is really simple and easy to understand.” At that point, no keep/revise decision had been given. In the resumed 2026-12-07 chat, the learner said the served page felt “warm and minimalist.”
 - **Later layout decision:** Learner approved keeping the layout after the desktop and narrow-screen observations; this approval adds no new explanation.
 - **Keyboard observation:** In response to the Tab prompt, learner identified the size controls and Add to bag as the focused items. Focus order or any difficulty was not described.
 - **Narrow/mobile observation:** Learner said the layout felt nicely spaced and not cramped. They named spacing as a reason it remained clear on a narrow screen.

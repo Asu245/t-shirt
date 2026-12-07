@@ -101,6 +101,7 @@ These are deliberately short design hypotheses. They are not real people, demogr
 The current [SPEC.md](../SPEC.md) records Min's name, Innocent archetype, calm/reassuring/reliable voice, warm minimal styling, and the promise “Just good old reliable for when you don't know what to wear.” This research does not replace those learner-approved decisions.
 
 The existing storefront already includes:
+
 - A visible size selector and demo-bag interaction.
 - A clearly labeled fictional demo price.
 - A free styling suggestion.
