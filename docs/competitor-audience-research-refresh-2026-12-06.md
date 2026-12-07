@@ -31,6 +31,7 @@ I reviewed official US T-shirt collection pages and the COS fit guide on 2026-12
 ### Everlane — product and fabric information
 
 **Source:** [Everlane men's tees and tanks](https://www.everlane.com/collections/mens-tees-and-tanks)  
+**Freshness note:** The available search-index snapshot for this page was marked as crawled about two months ago. Re-open the live page before final submission to confirm the collection labels and FAQ have not changed.  
 **Observed:** The collection groups products with labels including Essential, Archive, Midweight, Waffle, and Pique, and presents the range as everyday wardrobe basics. Its collection-level FAQ discusses cotton T-shirts, fit types, organic cotton, and production-related positioning.  
 **Interpretation:** Fabric and product categories give shoppers more specific ways to compare products than a generic “quality” claim. The page's brand claims are not independently verified by this review.  
 **Lesson for Min:** A concise facts section can build clarity when the facts are known. Min should publish composition, care, sourcing, and durability information only when it is verified for this exact shirt. Do not borrow Everlane's claims.
