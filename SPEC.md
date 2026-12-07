@@ -91,3 +91,11 @@ No follow-up is selected. After keeping `BRAND-001`, choose one next cycle: perh
 - **Research document:** [Competitor and audience research](docs/competitor-audience-research.md), with official UNIQLO, COS, and Everlane source links and an access date of 2026-11-23.
 - **Status:** Research draft is on branch `research/competitor-audience-review`. Learner confirmed the practical minimalist as primary and design-conscious shopper as secondary on 2026-11-23. Both remain unvalidated design hypotheses, not customer findings.
 - **Research-to-feature trace:** The document maps observed competitor page patterns to proposed Min features and planned checks. Planned checks are not reported as completed results.
+
+
+### Competitor and audience research refresh — 2026-12-06
+
+- **Updated desk research:** [Competitor and audience research refresh](docs/competitor-audience-research-refresh-2026-12-06.md). Rechecked official UNIQLO, COS, and Everlane US T-shirt pages; recorded observed page patterns separately from interpretation.
+- **Audience status:** Practical Minimalist remains the learner-confirmed primary design hypothesis; Design-conscious shopper remains the secondary hypothesis. Neither is validated customer research.
+- **Next evidence:** Conduct the proposed open-ended audience conversations and observe the core product/size/demo-bag task before describing either audience as validated.
+- **Limit:** No Min fabric, fit, care, sourcing, durability, sustainability, or sales claims should be added without product-specific evidence.
