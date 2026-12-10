@@ -584,6 +584,17 @@ legend {
   opacity: 0.5;
 }
 
+.bag-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1.25rem;
+}
+
+.buy-button {
+  min-width: 145px;
+}
+
 .bag-details .field-help {
   margin-top: 0.4rem;
   font-size: 0.69rem;
