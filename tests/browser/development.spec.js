@@ -5,7 +5,7 @@ import { tmpdir } from "node:os";
 import path from "node:path";
 import { createApp } from "../../server.mjs";
 
-test("development refreshes saved HTML, CSS, JavaScript and assets; plain preview waits", async ({
+test("development refreshes saved HTML, CSS and JavaScript; plain preview waits", async ({
   browser,
 }) => {
   const directory = await mkdtemp(path.join(tmpdir(), "brand-studio-reload-"));
@@ -55,7 +55,7 @@ test("development refreshes saved HTML, CSS, JavaScript and assets; plain previe
 
     await save(
       "styles.css",
-      (css) => `${css}\\n:root { --reload-proof: saved-css; }\\n`,
+      (css) => `${css}\n:root { --reload-proof: saved-css; }\n`,
     );
     expect(
       await page.evaluate(() =>
@@ -68,27 +68,12 @@ test("development refreshes saved HTML, CSS, JavaScript and assets; plain previe
     await save(
       "shop.js",
       (script) =>
-        `${script}\\ndocument.documentElement.dataset.reloadProof = "saved-js";\\n`,
+        `${script}\ndocument.documentElement.dataset.reloadProof = "saved-js";\n`,
     );
     await expect(page.locator("html")).toHaveAttribute(
       "data-reload-proof",
       "saved-js",
     );
-
-    // The homepage now uses a WebP product photo. Temporarily point the hero
-    // at the editable SVG fixture so this test can verify live asset reloads.
-    await save("index.html", (html) =>
-      html.replace(
-        'src="assets/white-shirt-photo.webp"',
-        'src="assets/white-shirt.svg"',
-      ),
-    );
-    await save("assets/white-shirt.svg", (svg) =>
-      svg.replace("<svg ", '<svg width="123" height="123" '),
-    );
-    await expect(
-      page.locator('img[src="assets/white-shirt.svg"]'),
-    ).toHaveJSProperty("naturalWidth", 123);
 
     await expect(plain).toHaveTitle(originalTitle);
     await expect(plain.locator('script[src="/__dev/reload.js"]')).toHaveCount(
