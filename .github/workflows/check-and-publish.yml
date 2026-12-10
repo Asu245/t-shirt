@@ -19,6 +19,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Show exact Prettier corrections
+        run: |
+          npx prettier --write public/shop.js tests/browser/studio.spec.js
+          git diff -- public/shop.js tests/browser/studio.spec.js
       - run: npx playwright install --with-deps chromium
       - run: npm run check
 
