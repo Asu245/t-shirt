@@ -32,6 +32,35 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await expect(page.locator("#bag-count")).toHaveText("0");
 });
 
+test("buy: an empty bag asks the shopper to add an item first", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "Buy", exact: true }).click();
+  await expect(page.locator("#bag-status")).toHaveText(
+    "Please add something to your bag first.",
+  );
+  await expect(page.locator("#bag-count")).toHaveText("0");
+});
+
+test("buy: a non-empty bag shows thanks and clears the completed demo order", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.locator('input[name="size"][value="M"]').check();
+  await page.getByRole("button", { name: "Add to bag", exact: true }).click();
+  await page.getByRole("button", { name: "Buy", exact: true }).click();
+  await expect(page.locator("#bag-status")).toContainText(
+    "Thank you for your purchase!",
+  );
+  await expect(page.locator("#bag-status")).toContainText(
+    "no payment was taken",
+  );
+  await expect(page.locator("#bag-count")).toHaveText("0");
+  await page.reload();
+  await expect(page.locator("#bag-count")).toHaveText("0");
+});
+
 test("keyboard: the skip link reaches main and the size controls work without a mouse", async ({
   page,
 }) => {
