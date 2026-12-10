@@ -21,8 +21,8 @@ jobs:
       - run: npm ci
       - name: Show exact Prettier corrections
         run: |
-          npx prettier --write public/shop.js tests/browser/studio.spec.js
-          git diff -- public/shop.js tests/browser/studio.spec.js
+          npx prettier --write public/shop.js tests/browser/studio.spec.js tests/browser/development.spec.js
+          git diff -- public/shop.js tests/browser/studio.spec.js tests/browser/development.spec.js
       - run: npx playwright install --with-deps chromium
       - run: npm run check
 
