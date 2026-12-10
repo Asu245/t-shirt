@@ -49,7 +49,8 @@ test("development refreshes saved HTML, CSS and JavaScript; plain preview waits"
       html.replace("</title>", " — saved HTML</title>"),
     );
     await expect(page).toHaveTitle(`${originalTitle} — saved HTML`);
-    await expect(page.locator("#bag-count")).toHaveText("0");
+    // A development refresh reloads the page but must retain the saved bag.
+    await expect(page.locator("#bag-count")).toHaveText("1");
 
     await save(
       "styles.css",
