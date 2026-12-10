@@ -54,8 +54,7 @@
   clearBag.addEventListener("click", () => {
     bag.length = 0;
     renderBag();
-    bagStatus.textContent =
-      "Your bag is empty. Choose a size to try it again.";
+    bagStatus.textContent = "Your bag is empty. Choose a size to try it again.";
     form.querySelector('input[name="size"]:checked')?.focus();
   });
 })();
