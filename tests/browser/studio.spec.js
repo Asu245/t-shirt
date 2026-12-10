@@ -22,6 +22,10 @@ test("positive: a shopper can choose sizes, add items, and empty the demo bag", 
   await page.locator('input[name="size"][value="L"]').check();
   await page.getByRole("button", { name: "Add to bag", exact: true }).click();
   await expect(page.locator("#bag-count")).toHaveText("2");
+  await page.reload();
+  await expect(page.locator("#bag-count")).toHaveText("2");
+  await expect(page.locator("#bag-items")).toContainText("Size M");
+  await expect(page.locator("#bag-items")).toContainText("Size L");
   await page.getByRole("button", { name: "Empty bag", exact: true }).click();
   await expect(page.locator("#bag-count")).toHaveText("0");
   await page.reload();
