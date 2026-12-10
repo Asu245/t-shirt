@@ -159,11 +159,16 @@
             Your bag is empty. Choose a size to try it.
           </p>
           <ul id="bag-items" class="bag-items"></ul>
-          <button id="clear-bag" class="text-button" type="button" disabled>
-            Empty bag
-          </button>
+          <div class="bag-actions">
+            <button id="clear-bag" class="text-button" type="button" disabled>
+              Empty bag
+            </button>
+            <button id="buy-button" class="button button-primary buy-button" type="button">
+              Buy <span aria-hidden="true">↗</span>
+            </button>
+          </div>
           <p class="field-help">
-            Saved in this browser. Refresh to keep it; Empty bag clears it.
+            Saved in this browser. Refresh to keep it; Empty bag clears it. Buy runs a demo checkout only.
           </p>
         </div>
       </section>
