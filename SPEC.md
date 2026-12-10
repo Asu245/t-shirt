@@ -13,7 +13,7 @@ This is the durable agreement between the learner and agent. Keep it concise and
 
 ## Product boundary
 
-The product stays the same white T-shirt in both previews. The baseline has a size selector and temporary demo bag. No real orders, payment, accounts, or persistence. Do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
+The product stays the same white T-shirt in both previews. The storefront has a size selector and demo bag. Bag contents persist in this browser with local storage and can be cleared with Empty bag. No real orders, payment, accounts, or server-side storage. Do not add unsupported claims about materials, manufacturing, sustainability, fit, delivery, scarcity, reviews, or sales.
 
 ## Audience hypotheses
 
