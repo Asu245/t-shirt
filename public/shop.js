@@ -10,7 +10,29 @@
   const bagItems = document.querySelector("#bag-items");
   const clearBag = document.querySelector("#clear-bag");
   const sizes = ["S", "M", "L", "XL"];
+  const storageKey = "min-demo-bag";
   const bag = [];
+
+  const saveBag = () => {
+    try {
+      window.localStorage.setItem(storageKey, JSON.stringify(bag));
+      return true;
+    } catch {
+      return false;
+    }
+  };
+
+  const loadBag = () => {
+    try {
+      const saved = JSON.parse(window.localStorage.getItem(storageKey) || "[]");
+      if (!Array.isArray(saved)) return [];
+      return saved.filter((size) => sizes.includes(size));
+    } catch {
+      return [];
+    }
+  };
+
+  bag.push(...loadBag());
 
   const renderBag = () => {
     bagCount.textContent = String(bag.length);
@@ -24,6 +46,12 @@
       bagItems.append(item);
     });
   };
+
+  renderBag();
+  if (bag.length) {
+    const itemWord = bag.length === 1 ? "item" : "items";
+    bagStatus.textContent = `Your bag has ${bag.length} ${itemWord} saved in this browser.`;
+  }
 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
@@ -39,6 +67,7 @@
 
     sizeError.hidden = true;
     bag.push(selected.value);
+    saveBag();
     renderBag();
     const itemWord = bag.length === 1 ? "item" : "items";
     bagStatus.textContent = `Added a white T-shirt in size ${selected.value}. Your bag has ${bag.length} ${itemWord}.`;
@@ -53,6 +82,7 @@
 
   clearBag.addEventListener("click", () => {
     bag.length = 0;
+    saveBag();
     renderBag();
     bagStatus.textContent = "Your bag is empty. Choose a size to try it again.";
     form.querySelector('input[name="size"]:checked')?.focus();
