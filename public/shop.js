@@ -9,6 +9,7 @@
   const bagStatus = document.querySelector("#bag-status");
   const bagItems = document.querySelector("#bag-items");
   const clearBag = document.querySelector("#clear-bag");
+  const buyButton = document.querySelector("#buy-button");
   const sizes = ["S", "M", "L", "XL"];
   const storageKey = "min-demo-bag";
   const bag = [];
@@ -86,5 +87,18 @@
     renderBag();
     bagStatus.textContent = "Your bag is empty. Choose a size to try it again.";
     form.querySelector('input[name="size"]:checked')?.focus();
+  });
+
+  buyButton.addEventListener("click", () => {
+    if (bag.length === 0) {
+      bagStatus.textContent = "Please add something to your bag first.";
+      return;
+    }
+
+    bag.length = 0;
+    saveBag();
+    renderBag();
+    bagStatus.textContent =
+      "Thank you for your purchase! This was a demo checkout; no payment was taken.";
   });
 })();
