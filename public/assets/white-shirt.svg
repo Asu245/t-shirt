@@ -1,28 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880" role="img" aria-labelledby="title description">
-  <title id="title">Plain white T-shirt</title>
-  <desc id="description">Illustration of an unbranded white short-sleeved T-shirt on a neutral background.</desc>
+  <title id="title">Realistic plain white T-shirt</title>
+  <desc id="description">A softly lit, realistic product-style rendering of a plain white cotton crew-neck T-shirt on a light gray studio background.</desc>
   <defs>
-    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#eeeee9"/>
-      <stop offset=".24" stop-color="#fff"/>
-      <stop offset=".72" stop-color="#fafbf8"/>
-      <stop offset="1" stop-color="#e9ebe5"/>
-    </linearGradient>
-    <linearGradient id="neck" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#daddd6"/>
-      <stop offset="1" stop-color="#f2f3ee"/>
-    </linearGradient>
-    <filter id="shadow" x="-30%" y="-20%" width="160%" height="160%">
-      <feDropShadow dx="0" dy="23" stdDeviation="20" flood-color="#333b2e" flood-opacity=".10"/>
-    </filter>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0f0ed"/><stop offset="1" stop-color="#dfe1df"/></linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="1" y2=".12"><stop stop-color="#e7e8e6"/><stop offset=".16" stop-color="#fff"/><stop offset=".48" stop-color="#fbfbfa"/><stop offset=".78" stop-color="#f1f2f0"/><stop offset="1" stop-color="#dedfdd"/></linearGradient>
+    <linearGradient id="sleeve" x1="0" y1="0" x2=".9" y2=".8"><stop stop-color="#fdfdfc"/><stop offset=".65" stop-color="#f5f6f4"/><stop offset="1" stop-color="#dfe1de"/></linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d7d9d6"/><stop offset=".32" stop-color="#fff"/><stop offset=".72" stop-color="#f3f4f2"/><stop offset="1" stop-color="#d5d8d4"/></linearGradient>
+    <linearGradient id="hem" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d8dad7"/><stop offset=".35" stop-color="#fff"/><stop offset="1" stop-color="#e5e7e4"/></linearGradient>
+    <filter id="shadow" x="-30%" y="-25%" width="160%" height="170%"><feGaussianBlur in="SourceAlpha" stdDeviation="18"/><feOffset dy="18"/><feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <filter id="texture"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="8"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .045"/></feComponentTransfer><feBlend in="SourceGraphic" mode="multiply"/></filter>
   </defs>
-  <rect width="800" height="880" fill="#e8eae1"/>
-  <ellipse cx="400" cy="744" rx="203" ry="23" fill="#d5d9cd" opacity=".6"/>
+  <rect width="800" height="880" fill="url(#bg)"/>
+  <ellipse cx="400" cy="786" rx="218" ry="24" fill="#9da19b" opacity=".16"/>
   <g filter="url(#shadow)">
-    <path d="M310 144 232 178 110 305 205 394 253 350 248 713Q397 746 552 713L547 350 595 394 690 305 568 178 490 144Q454 185 400 185T310 144Z" fill="url(#fabric)" stroke="#daddd6" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M310 144Q328 226 400 226T490 144L468 135Q444 162 400 162T332 135Z" fill="url(#neck)" stroke="#d4d8ce" stroke-width="2"/>
-    <path d="M332 135Q340 192 400 192T468 135Q444 162 400 162T332 135Z" fill="#d5d9cf"/>
-    <path d="M317 146Q334 213 400 213T483 146M253 350 262 277M547 350 538 277M248 695Q400 723 552 695M123 303 207 381M677 303 593 381" fill="none" stroke="#dfe2d9" stroke-width="3"/>
-    <path d="M275 385Q282 494 267 605M525 385Q518 494 533 605" fill="none" stroke="#e6e9e1" stroke-width="5" opacity=".8"/>
+    <path d="M310 130 232 163Q208 169 190 191L88 309Q83 315 89 321L184 410Q191 416 198 409L244 361 239 737Q400 766 561 737L556 361 602 409Q609 416 616 410L711 321Q717 315 712 309L610 191Q592 169 568 163L490 130Q462 180 400 181 338 180 310 130Z" fill="url(#body)" stroke="#d8dad7" stroke-width="2"/>
+    <path d="M310 130Q326 206 400 207 474 206 490 130L468 121Q452 169 400 170 348 169 332 121Z" fill="url(#collar)" stroke="#d0d3cf" stroke-width="2"/>
+    <path d="M332 121Q344 174 400 176 456 174 468 121" fill="none" stroke="#c9ccc8" stroke-width="3" opacity=".65"/>
+    <path d="M322 137Q340 194 400 195 460 194 478 137" fill="none" stroke="#fff" stroke-width="4" opacity=".9"/>
+    <path d="M239 361 250 278Q255 240 276 211M561 361 550 278Q545 240 524 211" fill="none" stroke="#e0e2df" stroke-width="3" opacity=".8"/>
+    <path d="M96 311 185 393 197 402M704 311 615 393 603 402" fill="none" stroke="#fff" stroke-width="4" opacity=".8"/>
+    <path d="M244 715Q400 742 556 715L561 737Q400 766 239 737Z" fill="url(#hem)" stroke="#d7d9d6" stroke-width="2"/>
+    <path d="M247 724Q400 750 553 724" fill="none" stroke="#cfd2ce" stroke-width="2" opacity=".7"/>
+    <path d="M277 380Q285 445 270 520M523 380Q515 445 530 520" fill="none" stroke="#e6e8e5" stroke-width="8" opacity=".55"/>
+    <path d="M300 548Q320 565 312 607M500 548Q480 565 488 607M350 680Q400 690 450 680" fill="none" stroke="#e6e8e5" stroke-width="5" opacity=".48"/>
+    <path d="M320 220Q355 232 380 225M420 225Q450 233 480 220" fill="none" stroke="#fff" stroke-width="5" opacity=".35"/>
+    <path d="M245 365Q260 374 275 370M555 365Q540 374 525 370" fill="none" stroke="#d8dad7" stroke-width="3" opacity=".7"/>
   </g>
+  <path d="M245 190Q400 222 555 190" fill="none" stroke="#fff" stroke-width="2" opacity=".35"/>
 </svg>
